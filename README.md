@@ -4,14 +4,14 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Mohamed Amin</h1>
-<h3 align="center">Junior Software Developer | IT Graduate | Problem Solver</h3>
+<h3 align="center">Full Stack Software Developer | Problem Solver</h3>
 
 ---
 
 ## 🚀 About Me
 
 * 🎓 IT Graduate
-* 💻 Junior Developer passionate about **Web Development, System Design & DevOps**
+* 💻 Full Stack Developer passionate about **Web Development, System Design & DevOps**
 * 🧠 Strong interest in **clean architecture, scalability, and automation**
 * 🌍 Based in Tunisia
 * 🔍 Always learning, always improving
